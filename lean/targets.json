@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-002032-A843-LargeSummandsFromPowersOfTwoAndThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "0c2fa50160a41230c376da5fda5febaaa9040601c360f06619e06719fbedecbd",
+      "source": {
+        "revision": "9d9487f3ad740a9552b1c74fd204cd6142ff9798",
+        "path": "README.md",
+        "sha256": "e6c3f51c225a6981a667840035ef0943e5291d74ca150794094e57d2e473e6ed",
+        "authors": [
+          "Paul Erdős",
+          "Mordechai Lewin"
+        ],
+        "locator": "Section 2, printed p. 840 (PDF p. 4), the labeled Conjecture beginning “For every t” after the “Additional questions” paragraph.",
+        "prior_credit": "Erdős and Lewin state the fixed-threshold conjecture. The publisher abstract by Yang and Zhao presents the stronger lower bound of order the integer divided by its logarithm, for every integer at least two."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative integer $t$, does there exist a nonnegative integer $n_0$ such that every integer $n>n_0$ has a representation $n=\\sum_{a\\in S}a$ with $a>t$ for every $a\\in S$?",
+          "title": "Representing large integers with large summands from powers of two and three",
+          "value": "The target records the original threshold quantifiers. Every prescribed lower bound on the summands must work for all sufficiently large integers."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $t$，是否存在非负整数 $n_0$，使得每个整数 $n>n_0$ 都能写成 $n=\\sum_{a\\in S}a$，且每个 $a\\in S$ 均满足 $a>t$？",
+          "title": "用二和三的幂之积把充分大的整数表示为大加数之和",
+          "value": "这个目标保留了原猜想的量词顺序。每个预先给定的加数下界都必须对所有充分大的整数成立。"
+        }
+      }
+    }
+  }
 }
